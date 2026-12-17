@@ -1,3 +1,19 @@
+# A sharper clique partition bound for dense four-clique-free graphs
+
+## Original statement
+
+Let $G$ be a simple graph with $n$ vertices, $k$ edges, and no four-vertex clique. Write $q=\lfloor n^2/4\rfloor$. If $k>n^2/4$, then the edges of $G$ can be partitioned into at most $2q-k$ cliques.
+
+## Source or original work
+
+Győri and Keszegh, On the number of edge-disjoint triangles in four-clique-free graphs, Theorem 1.
+
+## Definitions and assumptions
+
+Each edge belongs to exactly one part. Each part is a single edge or a triangle, since the graph contains no $K_4$. A partition using $b$ triangles has $k-2b$ parts.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
