@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011603-B5C6-FourCliqueFreeGraphsHaveSmallerCliquePartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "29832741234931202972a1322e6e120fe7b2324cba2e522f7d56250b4090e4fb",
+      "source": {
+        "revision": "244c06f2ab1362f4a038f05d7b81b22b94eb3bbb",
+        "path": "README.md",
+        "sha256": "89c294a7552378a7f73dda2be8525586ddcfdcd58f8c795a4b900867f895bb39",
+        "authors": [
+          "Ervin Győri",
+          "Balázs Keszegh"
+        ],
+        "locator": "Theorem 1 (arXiv v1, p. 2) and the formulation of the excess over the balanced bipartite edge count in Conjecture 1 (p. 1).",
+        "prior_credit": "Győri and Keszegh proved the edge-disjoint triangle theorem. The upper bound on the number of parts is equivalent to that theorem on the dense range."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a simple graph with $n$ vertices, $k$ edges, and no four-vertex clique. Write $q=\\lfloor n^2/4\\rfloor$. If $k>n^2/4$, then the edges of $G$ can be partitioned into at most $2q-k$ cliques.",
+          "title": "A sharper clique partition bound for dense four-clique-free graphs",
+          "value": "The estimate converts the guaranteed triangle packing into a bound on the number of edge-disjoint cliques."
+        },
+        "zh": {
+          "statement": "设简单图 $G$ 有 $n$ 个顶点、$k$ 条边且无四顶点团。令 $q=\\lfloor n^2/4\\rfloor$。若 $k>n^2/4$，则 $G$ 的边集可以划分成至多 $2q-k$ 个团。",
+          "title": "无四团密图的更强团划分上界",
+          "value": "该估计把边不交三角形数的保证转化为边不交团的个数上界。"
+        }
+      }
+    }
+  }
 }
